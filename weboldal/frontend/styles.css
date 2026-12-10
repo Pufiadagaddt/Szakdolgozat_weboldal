@@ -1,0 +1,163 @@
+/* styles.css */
+
+body {
+    background-color: #f8f9fa; 
+    font-family: "Segoe UI", sans-serif;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+#no-stops, #no-stops-label {
+    cursor: pointer;
+}
+
+#adult-label, #children-label, #infant-label {
+    font-size: 13px;
+}
+
+#adult-seats, #children-seats, #infant-seats {
+    width: 80px;
+}
+
+.spinner-border {
+    width: 48px;
+    height: 48px;
+}
+
+#price-buffer {
+    visibility: hidden;
+}
+
+#tick {
+    font-size: 64px;
+}
+
+.progress {
+    height: 5px;
+}
+
+.progress-bar {
+    width: 0%;
+}
+
+#alertContainer {
+    z-index: 1100;
+}
+
+#passengerIcon {
+    width: 45px;
+    height: 45px;
+}
+
+.price-container {
+    top: 20px;
+}
+
+#outbound-flight-icon {
+    transform: rotate(45deg);
+}
+
+#return-flight-icon {
+    transform: rotate(225deg);
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+    background-color: #fff !important;
+}
+
+/* Fekete placeholder szöveg*/
+.form-control:focus::placeholder{
+    color:black !important; /* !important kötelező, mivel a Bootstrap natívan felülírja az attribútumot */
+}
+
+/* Az üres select mezők értékének megjelenítése szürkén */
+select:required:invalid {
+    color: gray;
+}
+
+/* Fekete szöveg az select input mező legördülő lista elemihez */
+option {
+    color: black;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1; 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8; 
+}
+
+.flight-card {
+    transition: all 0.3s ease;
+    border: 1px solid transparent !important;
+}
+
+.flight-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    border-color: rgba(13, 110, 253, 0.2) !important;
+}
+
+/* Színes csík az üzenetdoboz bal oldalán */
+.alert::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+}
+
+/* Csík színének beállítása az üzenet típusa alapján */
+.alert.alert-success::before { 
+    background-color: #198754;
+}
+.alert.alert-danger::before { 
+    background-color: #dc3545;
+}
+.alert.alert-warning::before { 
+    background-color: #ffc107;
+}
+
+.card-wrapper {
+    width: 420px;
+}
+
+.credit-card {
+    box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+.credit-card-ui .magnetic-strip {
+    background: #000000;
+    height: 48px;
+    margin: 0 -24px 32px -24px;
+}
+
+.credit-card-ui label {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.credit-card-ui .form-control {
+    background: transparent !important;
+    color: #ffffff;
+    padding-left: 0;
+}
+
+.credit-card-ui .form-control::placeholder {
+    color: rgba(255,255,255,.6);
+}
+
+.credit-card-ui .cvc-box {
+    text-align: right;
+}

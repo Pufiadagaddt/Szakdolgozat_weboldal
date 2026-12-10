@@ -1,0 +1,292 @@
+{
+  "type": "flight-offers-pricing",
+  "flightOffers": [
+    {
+      "type": "flight-offer",
+      "id": "2",
+      "source": "GDS",
+      "instantTicketingRequired": false,
+      "nonHomogeneous": false,
+      "paymentCardRequired": false,
+      "lastTicketingDate": "2026-07-16",
+      "itineraries": [
+        {
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "LGW",
+                "terminal": "N",
+                "at": "2026-07-16T10:25:00"
+              },
+              "arrival": {
+                "iataCode": "CDG",
+                "terminal": "2E",
+                "at": "2026-07-16T12:40:00"
+              },
+              "carrierCode": "AF",
+              "number": "1705",
+              "aircraft": {
+                "code": "223"
+              },
+              "operating": {
+                "carrierCode": "AF"
+              },
+              "duration": "PT1H15M",
+              "id": "9",
+              "numberOfStops": 0,
+              "co2Emissions": [
+                {
+                  "weight": 49,
+                  "weightUnit": "KG",
+                  "cabin": "ECONOMY"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "CDG",
+                "terminal": "2E",
+                "at": "2026-07-17T09:15:00"
+              },
+              "arrival": {
+                "iataCode": "LGW",
+                "terminal": "N",
+                "at": "2026-07-17T09:25:00"
+              },
+              "carrierCode": "AF",
+              "number": "1704",
+              "aircraft": {
+                "code": "223"
+              },
+              "operating": {
+                "carrierCode": "AF"
+              },
+              "duration": "PT1H10M",
+              "id": "30",
+              "numberOfStops": 0,
+              "co2Emissions": [
+                {
+                  "weight": 49,
+                  "weightUnit": "KG",
+                  "cabin": "ECONOMY"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "HUF",
+        "total": "192900.00",
+        "base": "83600.00",
+        "fees": [
+          {
+            "amount": "0.00",
+            "type": "SUPPLIER"
+          },
+          {
+            "amount": "0.00",
+            "type": "TICKETING"
+          },
+          {
+            "amount": "0.00",
+            "type": "FORM_OF_PAYMENT"
+          }
+        ],
+        "grandTotal": "192900.00",
+        "billingCurrency": "HUF"
+      },
+      "pricingOptions": {
+        "fareType": [
+          "PUBLISHED"
+        ],
+        "includedCheckedBagsOnly": false
+      },
+      "validatingAirlineCodes": [
+        "AF"
+      ],
+      "travelerPricings": [
+        {
+          "travelerId": "1",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "HUF",
+            "total": "89800",
+            "base": "39900",
+            "taxes": [
+              {
+                "amount": "2700.00",
+                "code": "O4"
+              },
+              {
+                "amount": "5700.00",
+                "code": "QX"
+              },
+              {
+                "amount": "17800.00",
+                "code": "YQ"
+              },
+              {
+                "amount": "1200.00",
+                "code": "YR"
+              },
+              {
+                "amount": "6300.00",
+                "code": "GB"
+              },
+              {
+                "amount": "6700.00",
+                "code": "FR"
+              },
+              {
+                "amount": "9500.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "30900"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "9",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            },
+            {
+              "segmentId": "30",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            }
+          ]
+        },
+        {
+          "travelerId": "2",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "HUF",
+            "total": "89800",
+            "base": "39900",
+            "taxes": [
+              {
+                "amount": "2700.00",
+                "code": "O4"
+              },
+              {
+                "amount": "5700.00",
+                "code": "QX"
+              },
+              {
+                "amount": "17800.00",
+                "code": "YQ"
+              },
+              {
+                "amount": "1200.00",
+                "code": "YR"
+              },
+              {
+                "amount": "6300.00",
+                "code": "GB"
+              },
+              {
+                "amount": "6700.00",
+                "code": "FR"
+              },
+              {
+                "amount": "9500.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "30900"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "9",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            },
+            {
+              "segmentId": "30",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            }
+          ]
+        },
+        {
+          "travelerId": "3",
+          "fareOption": "STANDARD",
+          "travelerType": "HELD_INFANT",
+          "associatedAdultId": "1",
+          "price": {
+            "currency": "HUF",
+            "total": "13300",
+            "base": "3800",
+            "taxes": [
+              {
+                "amount": "9500.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "9500"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "9",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            },
+            {
+              "segmentId": "30",
+              "cabin": "ECONOMY",
+              "fareBasis": "TYS0ABLA",
+              "brandedFare": "LIGHT",
+              "class": "T",
+              "includedCheckedBags": {
+                "quantity": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bookingRequirements": {
+    "emailAddressRequired": true,
+    "mobilePhoneNumberRequired": true,
+    "travelerRequirements": [
+      {
+        "travelerId": "3",
+        "dateOfBirthRequired": true
+      }
+    ]
+  }
+}

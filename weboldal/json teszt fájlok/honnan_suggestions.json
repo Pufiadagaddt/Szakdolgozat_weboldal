@@ -1,0 +1,52 @@
+[
+  {
+    "label": "LONDON – UNITED KINGDOM",
+    "value": "LONDON",
+    "iataCode": "LON"
+  },
+  {
+    "label": "GUIYANG – CHINA",
+    "value": "GUIYANG",
+    "iataCode": "KWE"
+  },
+  {
+    "label": "CHANGCHUN – CHINA",
+    "value": "CHANGCHUN",
+    "iataCode": "CGQ"
+  },
+  {
+    "label": "WENZHOU – CHINA",
+    "value": "WENZHOU",
+    "iataCode": "WNZ"
+  },
+  {
+    "label": "LONG BEACH – UNITED STATES OF AMERICA",
+    "value": "LONG BEACH",
+    "iataCode": "LGB"
+  },
+  {
+    "label": "LYDD – UNITED KINGDOM",
+    "value": "LYDD",
+    "iataCode": "LYX"
+  },
+  {
+    "label": "ISLIP – UNITED STATES OF AMERICA",
+    "value": "ISLIP",
+    "iataCode": "ISP"
+  },
+  {
+    "label": "LONGYAN – CHINA",
+    "value": "LONGYAN",
+    "iataCode": "LCX"
+  },
+  {
+    "label": "LONGVIEW – UNITED STATES OF AMERICA",
+    "value": "LONGVIEW",
+    "iataCode": "GGG"
+  },
+  {
+    "label": "DIJON – FRANCE",
+    "value": "DIJON",
+    "iataCode": "DIJ"
+  }
+]

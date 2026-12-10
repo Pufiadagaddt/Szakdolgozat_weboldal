@@ -1,0 +1,181 @@
+{
+  "type": "flight-offers-pricing",
+  "flightOffers": [
+    {
+      "type": "flight-offer",
+      "id": "1",
+      "source": "GDS",
+      "instantTicketingRequired": false,
+      "nonHomogeneous": false,
+      "paymentCardRequired": false,
+      "lastTicketingDate": "2026-07-08",
+      "itineraries": [
+        {
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "LHR",
+                "terminal": "4",
+                "at": "2026-07-10T15:00:00"
+              },
+              "arrival": {
+                "iataCode": "ORY",
+                "terminal": "3",
+                "at": "2026-07-10T17:35:00"
+              },
+              "carrierCode": "IB",
+              "number": "5992",
+              "aircraft": {
+                "code": "320"
+              },
+              "operating": {
+                "carrierCode": "VY"
+              },
+              "duration": "PT1H35M",
+              "id": "133",
+              "numberOfStops": 0,
+              "co2Emissions": [
+                {
+                  "weight": 54,
+                  "weightUnit": "KG",
+                  "cabin": "ECONOMY"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "HUF",
+        "total": "103300.00",
+        "base": "62100.00",
+        "fees": [
+          {
+            "amount": "0.00",
+            "type": "SUPPLIER"
+          },
+          {
+            "amount": "0.00",
+            "type": "TICKETING"
+          },
+          {
+            "amount": "0.00",
+            "type": "FORM_OF_PAYMENT"
+          }
+        ],
+        "grandTotal": "103300.00",
+        "billingCurrency": "HUF"
+      },
+      "pricingOptions": {
+        "fareType": [
+          "PUBLISHED"
+        ],
+        "includedCheckedBagsOnly": false
+      },
+      "validatingAirlineCodes": [
+        "IB"
+      ],
+      "travelerPricings": [
+        {
+          "travelerId": "1",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "HUF",
+            "total": "36500",
+            "base": "20700",
+            "taxes": [
+              {
+                "amount": "6200.00",
+                "code": "GB"
+              },
+              {
+                "amount": "9600.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "15800"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "133",
+              "cabin": "ECONOMY",
+              "fareBasis": "AOHVYM",
+              "brandedFare": "OPTIMA",
+              "class": "A",
+              "includedCheckedBags": {
+                "quantity": 1
+              }
+            }
+          ]
+        },
+        {
+          "travelerId": "2",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "HUF",
+            "total": "36500",
+            "base": "20700",
+            "taxes": [
+              {
+                "amount": "6200.00",
+                "code": "GB"
+              },
+              {
+                "amount": "9600.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "15800"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "133",
+              "cabin": "ECONOMY",
+              "fareBasis": "AOHVYM",
+              "brandedFare": "OPTIMA",
+              "class": "A",
+              "includedCheckedBags": {
+                "quantity": 1
+              }
+            }
+          ]
+        },
+        {
+          "travelerId": "3",
+          "fareOption": "STANDARD",
+          "travelerType": "CHILD",
+          "price": {
+            "currency": "HUF",
+            "total": "30300",
+            "base": "20700",
+            "taxes": [
+              {
+                "amount": "9600.00",
+                "code": "UB"
+              }
+            ],
+            "refundableTaxes": "9600"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "133",
+              "cabin": "ECONOMY",
+              "fareBasis": "AOHVYM",
+              "brandedFare": "OPTIMA",
+              "class": "A",
+              "includedCheckedBags": {
+                "quantity": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bookingRequirements": {
+    "emailAddressRequired": true,
+    "mobilePhoneNumberRequired": true
+  }
+}

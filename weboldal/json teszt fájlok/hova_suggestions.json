@@ -1,0 +1,52 @@
+[
+  {
+    "label": "PARIS – FRANCE",
+    "value": "PARIS",
+    "iataCode": "PAR"
+  },
+  {
+    "label": "LE TOUQUET PARIS PLAGE – FRANCE",
+    "value": "LE TOUQUET PARIS PLAGE",
+    "iataCode": "LTQ"
+  },
+  {
+    "label": "STATE COLLEGE – UNITED STATES OF AMERICA",
+    "value": "STATE COLLEGE",
+    "iataCode": "SCE"
+  },
+  {
+    "label": "KALISPELL – UNITED STATES OF AMERICA",
+    "value": "KALISPELL",
+    "iataCode": "FCA"
+  },
+  {
+    "label": "PARKERSBURG – UNITED STATES OF AMERICA",
+    "value": "PARKERSBURG",
+    "iataCode": "PKB"
+  },
+  {
+    "label": "GRAND CANYON – UNITED STATES OF AMERICA",
+    "value": "GRAND CANYON",
+    "iataCode": "GCN"
+  },
+  {
+    "label": "AVON PARK – UNITED STATES OF AMERICA",
+    "value": "AVON PARK",
+    "iataCode": "AVO"
+  },
+  {
+    "label": "KATMAI NATIONAL PARK – UNITED STATES OF AMERICA",
+    "value": "KATMAI NATIONAL PARK",
+    "iataCode": "BKF"
+  },
+  {
+    "label": "BRAZORIA – UNITED STATES OF AMERICA",
+    "value": "BRAZORIA",
+    "iataCode": "BZT"
+  },
+  {
+    "label": "COLLEGE PARK – UNITED STATES OF AMERICA",
+    "value": "COLLEGE PARK",
+    "iataCode": "CGS"
+  }
+]
