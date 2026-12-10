@@ -1,2 +1,0 @@
-# Szakdolgozat_weboldal
-DKKZ7F_Kovács Kevin Dominik_Szakdolgozat
