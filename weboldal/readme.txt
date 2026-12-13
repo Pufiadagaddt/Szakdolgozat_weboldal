@@ -42,3 +42,9 @@ Nyissuk meg az SQL Server Configuration Manager-t, majd: SQL Server Network Conf
 Az adatbázis szerkezete egy .sql kiterjesztésű fájlban található.
 
 Importáláshoz nyissuk meg az SQL Server Management Studio-t: File menü -> Open File (itt válasszuk ki a script fájlt) -> Execute (F5 billentyű)
+
+Az e-mail küldéshez egy alkalmazásjelszót kell létrehozni:
+Gmail fiók kezelése (pl. Gmailen keresztül a jobb felső sarokban lévő profilra kattinta)
+"Keresés a Google-fiókban" keresősávba írjuk be: "Alkalamzásjelszavak" és kattintsunk rá
+Hozzunk létre egy alkalmazásjeslzót tetsző névvel.
+A generált 16 karakteres kódot másoljuk ki és illesszük be a .env fájlba az e-mail címmel együtt.
